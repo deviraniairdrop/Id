@@ -1,0 +1,6 @@
+{
+  "name": "Wisdom Crest School",
+  "description": "Demo school website for Wisdom Crest School (@wisdomcrestschool) featuring academic overview, campus showcase, admissions inquiry, AI chat advisor, and live voice call desk.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
